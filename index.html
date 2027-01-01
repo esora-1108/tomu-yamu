@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>社畜中間管理職 富む病む君</title>
+<meta name="description" content="上司と部下の板挟み選択型経営シミュレーション。富むか、病むか。1年12ヶ月を生き抜け。">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="app">
+  <header id="hud" hidden>
+    <div id="monthLabel">4月</div>
+    <div id="stats"></div>
+  </header>
+
+  <section id="screen-title" class="screen">
+    <p class="kicker">板挟み選択型 経営シミュレーション</p>
+    <h1>社畜中間管理職<br><span>富む病む君</span></h1>
+    <img class="hero" src="assets/images/hero.webp" alt="中間管理職の富む病む君">
+    <p class="lead">上司は言う「やれ」。部下は言う「無理です」。<br>
+    富む（資産・評価）と病む（健康）のあいだで、<br>1年12ヶ月を生き抜け。1プレイ2〜5分。</p>
+    <button id="btn-start" class="primary">4月から始める</button>
+    <button id="btn-continue" class="ghost" hidden>途中から再開する</button>
+    <p class="note">※笑いの矛先は理不尽な構造です。実在の人物・会社とは関係ありません。</p>
+  </section>
+
+  <section id="screen-game" class="screen" hidden>
+    <img id="heroImg" class="hero small" src="assets/images/hero.webp" alt="">
+    <div class="card">
+      <div id="who" class="who"></div>
+      <h2 id="evTitle"></h2>
+      <p id="evText"></p>
+    </div>
+    <div id="choices"></div>
+    <div id="result" hidden>
+      <p id="resultText"></p>
+      <div id="delta"></div>
+      <button id="btn-next" class="primary">次へ →</button>
+    </div>
+  </section>
+
+  <section id="screen-end" class="screen" hidden>
+    <p class="kicker">1年間の診断結果</p>
+    <img id="endImg" class="hero" src="assets/images/hero.webp" alt="">
+    <h2 id="endTitle"></h2>
+    <p id="endText" class="lead"></p>
+    <div id="endStats"></div>
+    <button id="btn-share" class="primary">結果をシェアする</button>
+    <button id="btn-retry" class="ghost">もう1年やる</button>
+  </section>
+</main>
+<script src="js/data/events.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
